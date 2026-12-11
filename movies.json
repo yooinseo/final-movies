@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "매트릭스",
+    "genre": "SF·액션",
+    "year": 1999,
+    "director": "라나 워쇼스키, 릴리 워쇼스키",
+    "description": "프로그래머 네오가 자신이 살아가는 세계의 정체를 알게 되고 인간의 자유를 되찾기 위해 싸우는 이야기.",
+    "img_src": "https://raw.githubusercontent.com/yooinseo/final-movies/main/matrix.jpg"
+  },
+  {
+    "id": 2,
+    "title": "기생충",
+    "genre": "드라마·스릴러",
+    "year": 2019,
+    "director": "봉준호",
+    "description": "서로 다른 경제적 환경에 놓인 두 가족이 만나면서 예상하지 못한 사건이 벌어지는 이야기.",
+    "img_src": "https://raw.githubusercontent.com/yooinseo/final-movies/main/parasite.jpg"
+  },
+  {
+    "id": 3,
+    "title": "극장판 귀멸의 칼날: 무한성편",
+    "genre": "애니메이션·액션",
+    "year": 2025,
+    "director": "소토자키 하루오",
+    "description": "무한성에 떨어진 귀살대가 혈귀들과 치열한 결전을 펼치는 이야기.",
+    "img_src": "https://raw.githubusercontent.com/yooinseo/final-movies/main/demonslayer.jpg"
+  },
+  {
+    "id": 4,
+    "title": "극장판 치이카와: 인어 섬의 비밀",
+    "genre": "애니메이션·판타지",
+    "year": 2026,
+    "director": "오이카와 케이",
+    "description": "치이카와와 친구들이 신비로운 섬에서 새로운 모험을 경험하는 이야기.",
+    "img_src": "https://raw.githubusercontent.com/yooinseo/final-movies/main/chiikawa.jpg"
+  },
+  {
+    "id": 5,
+    "title": "인터스텔라",
+    "genre": "SF·드라마",
+    "year": 2014,
+    "director": "크리스토퍼 놀란",
+    "description": "인류가 살아갈 새로운 행성을 찾기 위해 우주로 떠난 탐험가들의 이야기.",
+    "img_src": "https://raw.githubusercontent.com/yooinseo/final-movies/main/interstellar.jpg"
+  },
+  {
+    "id": 6,
+    "title": "라라랜드",
+    "genre": "뮤지컬·로맨스",
+    "year": 2016,
+    "director": "데이미언 셔젤",
+    "description": "배우를 꿈꾸는 미아와 재즈 음악가 세바스찬이 사랑과 꿈 사이에서 고민하는 이야기.",
+    "img_src": "https://raw.githubusercontent.com/yooinseo/final-movies/main/lalaland.jpg"
+  },
+  {
+    "id": 7,
+    "title": "극한직업",
+    "genre": "코미디·범죄",
+    "year": 2019,
+    "director": "이병헌",
+    "description": "범죄 조직을 수사하기 위해 치킨집을 운영하게 된 마약반 형사들의 이야기.",
+    "img_src": "https://raw.githubusercontent.com/yooinseo/final-movies/main/extremejob.jpg"
+  },
+  {
+    "id": 8,
+    "title": "남한산성",
+    "genre": "역사·드라마",
+    "year": 2017,
+    "director": "황동혁",
+    "description": "병자호란 당시 남한산성에 고립된 조선의 왕과 신하들이 국가의 운명을 두고 고민하는 이야기.",
+    "img_src": "https://raw.githubusercontent.com/yooinseo/final-movies/main/thefortress.jpg"
+  },
+  {
+    "id": 9,
+    "title": "오디세이",
+    "genre": "모험·판타지",
+    "year": 2026,
+    "director": "크리스토퍼 놀란",
+    "description": "트로이 전쟁 이후 고향으로 돌아가기 위해 험난한 여정을 떠나는 오디세우스의 이야기.",
+    "img_src": "https://raw.githubusercontent.com/yooinseo/final-movies/main/odyssey.jpg"
+  },
+  {
+    "id": 10,
+    "title": "존 윅",
+    "genre": "액션·스릴러",
+    "year": 2014,
+    "director": "채드 스타헬스키",
+    "description": "은퇴한 킬러 존 윅이 소중한 것을 잃은 뒤 다시 범죄 세계에 뛰어드는 이야기.",
+    "img_src": "https://raw.githubusercontent.com/yooinseo/final-movies/main/johnwick.jpg"
+  }
+]
